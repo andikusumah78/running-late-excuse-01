@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "Sorry I'm late; my houseplant staged an intervention about "
-    "the watering schedule, and leaving mid-speech felt rude."
+    "the watering schedule, and walking out mid-speech felt rude."
 )
 
 
